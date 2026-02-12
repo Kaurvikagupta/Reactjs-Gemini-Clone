@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #334155;
+  --greet-color: #c4c7c5;
+  --card-bg: #f0f4f9;
+  --sidebar-bg: #f0f4f9;
+  --nav-text: #585858;
+  --input-bg: #f0f4f9;
+  --border-color: #e2e8f0;
+}
+
+body.dark {
+  --bg-color: #131314;
+  --text-color: #e3e3e3;
+  --greet-color: #444746;
+  --card-bg: #1e1f20;
+  --sidebar-bg: #1e1f20;
+  --nav-text: #e3e3e3;
+  --input-bg: #1e1f20;
+  --border-color: #333537;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  animation: fadeIn 1.5s;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
